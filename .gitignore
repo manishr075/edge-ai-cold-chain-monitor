@@ -1,0 +1,10 @@
+firmware/**/config.h
+*.env
+*.bin
+*.elf
+*.o
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
